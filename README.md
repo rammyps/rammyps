@@ -27,7 +27,7 @@ Product and Solution Analyst who owns products from requirements discovery throu
 - **[product-operating-model-playbook](https://github.com/rammyps/product-operating-model-playbook)**: an open framework for AI-enabled roadmap governance, specification standards and sprint governance.
 
 #### Currently
-Independent Consultant (Product Management) since Sep 2024: roadmap, backlog, release and Salesforce-SAP integration governance for 3+ concurrent multi-country eCommerce programmes across APJ and EMEA.
+Independent Consultant (SkaleGrow) since Sep 2024. Head of Products at SkaleGrow since Dec 2026 (product management, client accounts, service packaging, SOPs); before that, roadmap, backlog, release and Salesforce-SAP integration governance for enterprise clients across APJ and EMEA.
 
 #### Connect
 [Summary page](https://rammyps.github.io/rammyps/) · [LinkedIn](https://linkedin.com/in/rammyps) · [Resume (PDF)](resume/RESUME_MAS.pdf) · rammyps23@gmail.com
